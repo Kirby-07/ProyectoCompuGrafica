@@ -41,19 +41,6 @@
         </widget>
        </item>
        <item>
-        <spacer name="verticalSpacer_2">
-         <property name="orientation">
-          <enum>Qt::Orientation::Vertical</enum>
-         </property>
-         <property name="sizeHint" stdset="0">
-          <size>
-           <width>20</width>
-           <height>40</height>
-          </size>
-         </property>
-        </spacer>
-       </item>
-       <item>
         <widget class="QGroupBox" name="panel_botones">
          <property name="minimumSize">
           <size>
@@ -94,6 +81,13 @@
           <string>Filtros y Efectos</string>
          </property>
          <layout class="QGridLayout" name="gridLayout">
+          <item row="2" column="0">
+           <widget class="QPushButton" name="btn_contraste_log">
+            <property name="text">
+             <string>Contraste Log</string>
+            </property>
+           </widget>
+          </item>
           <item row="0" column="0">
            <widget class="QPushButton" name="btn_negativo">
             <property name="text">
@@ -101,10 +95,10 @@
             </property>
            </widget>
           </item>
-          <item row="2" column="0">
-           <widget class="QPushButton" name="btn_contraste_log">
+          <item row="1" column="0">
+           <widget class="QPushButton" name="btn_grises">
             <property name="text">
-             <string>Contraste Log</string>
+             <string>Escala de Grises</string>
             </property>
            </widget>
           </item>
@@ -115,10 +109,16 @@
             </property>
            </widget>
           </item>
-          <item row="1" column="0">
-           <widget class="QPushButton" name="btn_grises">
+          <item row="4" column="0">
+           <widget class="QPushButton" name="btn_extraer_cmyk">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="MinimumExpanding" vsizetype="Fixed">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
             <property name="text">
-             <string>Escala de Grises</string>
+             <string>Extraer CMYK</string>
             </property>
            </widget>
           </item>
@@ -194,7 +194,7 @@
           <string>Fusión de Imágenes</string>
          </property>
          <layout class="QGridLayout" name="gridLayout_2">
-          <item row="1" column="1">
+          <item row="2" column="3">
            <widget class="QPushButton" name="btn_fusionar">
             <property name="sizePolicy">
              <sizepolicy hsizetype="MinimumExpanding" vsizetype="Fixed">
@@ -207,32 +207,26 @@
             </property>
            </widget>
           </item>
-          <item row="0" column="0">
+          <item row="1" column="0">
            <widget class="QLabel" name="lbl_info_secundaria">
             <property name="text">
              <string/>
             </property>
            </widget>
           </item>
-          <item row="0" column="1">
+          <item row="0" column="3">
+           <widget class="QCheckBox" name="check_ecualizar_fusion">
+            <property name="text">
+             <string>Ecualizar antes de fusionar</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="3">
            <widget class="QPushButton" name="btn_cargar_secundaria">
             <property name="text">
              <string>Cargar Imagen Secundaria</string>
             </property>
            </widget>
-          </item>
-          <item row="2" column="1">
-           <spacer name="verticalSpacer">
-            <property name="orientation">
-             <enum>Qt::Orientation::Vertical</enum>
-            </property>
-            <property name="sizeHint" stdset="0">
-             <size>
-              <width>20</width>
-              <height>40</height>
-             </size>
-            </property>
-           </spacer>
           </item>
          </layout>
         </widget>
